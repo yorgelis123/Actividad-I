@@ -1,0 +1,48 @@
+Actividad: diseñar las tablas (Entidades), definen las Claves y las Relaciones, y dibujan el
+esquema (E-R Diagrama conceptual y relacional). Y aplicar las 3 formas normales.
+
+1. Identificación de Entidades
+Lo primero que hacemos es identificar las entidades que formaran parte de la base de datos.
+Por ejemplo, supongamos que tenemos un sistema de gestión de inventario. Las entidades podrían
+ser:
+
+-Brands.
+-Categories.
+-Products.
+
+2. Definición de las Claves Primarias
+Se conoce que cada entidad necesita una clave primaria que la identifique de manera única:
+
+-Brands: id_brand (PK), name.
+
+-Categories: id_category (PK), name.
+
+-Products: id_product (PK), name_product, code, description, amount, id_brand (FK),
+id_category (FK).
+
+3. Relaciones entre Entidades
+
+-Claves Primarias: Identifican de manera única cada registro en una tabla (id_brand,
+id_category, id_product).
+
+-Claves Foráneas: Establecen relaciones entre tablas (id_brand, id_category en la tabla
+productos).
+
+Relaciones:
+
+-Brands – Products: Uno a Muchos (1:N), una marca puede tener múltiples productos
+asociados a ella. Cada producto está vinculado a una sola marca.
+
+-Categories – Products: Uno a Muchos (1:N), una categoría puede tener múltiples
+productos. Cada producto pertenece a una sola categoría.
+
+4. Aplicación de las Tres Formas Normales
+
+-Primera forma normal (1NF): las tablas tienen atributos atómicos eso quiere decir que
+no hay grupos repetitivos.
+
+-Segunda forma normal (2NF): las tablas cumplen con la 1NF y todos los atributos no
+clave depende completamente de la clave primaria(PK).
+
+-Tercera forma normal (1NF): todas las tablas cumplen con la 2NF y no hay
+dependencias transitivas.
